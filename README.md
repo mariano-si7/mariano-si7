@@ -27,12 +27,12 @@
 ### 1. [Capsule Corp Training Tracker](https://github.com/mariano-si7/capsule-corp-training-tracker) — Full-Stack con RAG local
 **Go (Fiber v3) · Vue 3 + Vuetify 3 · Firebird 5 / SQLite · Redis · Qdrant · Python (FastAPI + FastEmbed) · llama.cpp · Docker**
 
-Aplicación full-stack para registrar, analizar y guiar entrenamientos de calistenia. Incluye backend en capas, SPA, pipeline **RAG local en 2 fases** (Bi-Encoder + Cross-Encoder con re-ranking, búsqueda vectorial en Qdrant e inferencia local con llama.cpp), sesiones revocables en Redis, autenticación con bcrypt + HMAC-SHA256, más de **13 archivos de pruebas en Go**, Docker Compose y CI.
+Aplicación full-stack para registrar, analizar y guiar entrenamientos de calistenia. Incluye backend en capas, SPA, pipeline **RAG local en 2 fases** (Bi-Encoder + Cross-Encoder con re-ranking, búsqueda vectorial en Qdrant e inferencia local con llama.cpp), sesiones revocables en Redis, autenticación con bcrypt + HMAC-SHA256, **13 archivos de pruebas en Go**, Docker Compose y CI.
 
-### 2. [CampusCloud](https://github.com/mariano-si7/CAMPUSCLOUD) — Plataforma backend con persistencia políglota
+### 2. [CampusCloud](https://github.com/mariano-si7/CAMPUSCLOUD) — Plataforma backend con persistencia políglota *(proyecto académico en equipo)*
 **Node.js (Express 5) · SQL Server · MongoDB · PostgreSQL · Cassandra · Neo4j · Docker Compose · Nginx · GitHub Actions**
 
-API REST que combina un núcleo transaccional **ACID en SQL Server** (estudiantes, servicios y solicitudes) con un catálogo documental flexible en **MongoDB**, además de laboratorios de Cassandra (CQL) y Neo4j (Cypher). Incluye orquestación con Docker Compose, proxy inverso Nginx, **10 pruebas automatizadas** y CI validando pruebas y configuración de contenedores.
+API REST desarrollada en equipo que combina un núcleo transaccional **ACID en SQL Server** (estudiantes, servicios y solicitudes) con un catálogo documental flexible en **MongoDB**, además de laboratorios de Cassandra (CQL) y Neo4j (Cypher). Incluye orquestación con Docker Compose, proxy inverso Nginx, **10 pruebas automatizadas** y CI validando pruebas y configuración de contenedores.
 
 ### 3. [CleanLogin](https://github.com/mariano-si7/ProyectoSeguridad) — Autenticación con Clean Architecture
 **.NET 8 · C# · ASP.NET Core Web API · EF Core · SQL Server · BCrypt · JWT · xUnit · React · Vite**
