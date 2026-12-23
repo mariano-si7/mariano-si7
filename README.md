@@ -18,7 +18,7 @@
 - 💼 **Experiencia en producción:** realicé una estadía profesional de **4 meses** en la Universidad Tecnológica de Tula-Tepeji (UTTT, Área de Educación Continua), donde desarrollé **dos sistemas de control biométrico**: uno puesto en producción y operando hasta hoy, y otro desarrollado y entregado como proyecto principal.
 - 🎯 **Enfoque:** backend y APIs REST con **.NET 8, Node.js, Go y Python**, **persistencia políglota (SQL y NoSQL)**, contenerización con **Docker** y seguridad aplicada (JWT, bcrypt, HMAC-SHA256, PBKDF2).
 - 🎓 **Formación:** TSU en Desarrollo de Software Multiplataforma (concluido, título en trámite) y estudiante de 8.º cuatrimestre de **Ingeniería en Tecnologías de la Información e Innovación Digital** en la UTTT.
-- 📫 **Contacto:** [mariano.bocchi@gmail.com](mailto:mariano.bocchi@gmail.com)
+- 📫 **Contacto:** [mariano.bocchi@gmail.com](mailto:mariano.bocchi@gmail.com) · [LinkedIn](https://www.linkedin.com/in/mariano-calzadilla-alvarez-5739bb388/)
 
 ---
 
@@ -72,5 +72,6 @@ Documentación técnica (sin código propietario ni datos personales) de los dos
 
 <p align="center">
   <a href="mailto:mariano.bocchi@gmail.com"><img src="https://img.shields.io/badge/Email-mariano.bocchi@gmail.com-EA4335?style=flat-square&logo=gmail&logoColor=white" alt="Email" /></a>
+  <a href="https://www.linkedin.com/in/mariano-calzadilla-alvarez-5739bb388/"><img src="https://img.shields.io/badge/LinkedIn-Mariano_Calzadilla_Alvarez-0A66C2?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
   <a href="https://github.com/mariano-si7"><img src="https://img.shields.io/badge/GitHub-mariano--si7-181717?style=flat-square&logo=github&logoColor=white" alt="GitHub" /></a>
 </p>
